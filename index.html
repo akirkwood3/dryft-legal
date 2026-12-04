@@ -21,33 +21,30 @@
     line-height: 1.6;
   }
   main {
-    max-width: 680px;
+    max-width: 640px;
     margin: 0 auto;
     padding: 56px 24px 80px;
   }
   h1 {
-    font-size: 28px;
+    font-size: 26px;
     margin: 0 0 4px;
   }
   .updated {
     color: var(--slate);
     font-size: 14px;
-    margin-bottom: 40px;
+    margin-bottom: 32px;
   }
   h2 {
-    font-size: 18px;
-    margin: 36px 0 10px;
-    padding-bottom: 8px;
-    border-bottom: 1px solid var(--line);
+    font-size: 16px;
+    margin: 28px 0 8px;
   }
-  p, li { font-size: 15.5px; color: #1d3147; }
-  ul { padding-left: 22px; }
-  li { margin-bottom: 8px; }
+  p, li { font-size: 15px; color: #1d3147; }
+  ul { padding-left: 20px; margin: 8px 0; }
+  li { margin-bottom: 6px; }
   a { color: var(--accent); }
-  .lede { color: var(--slate); }
   footer {
-    margin-top: 48px;
-    padding-top: 20px;
+    margin-top: 40px;
+    padding-top: 16px;
     border-top: 1px solid var(--line);
     font-size: 13px;
     color: var(--slate);
@@ -59,101 +56,41 @@
   <h1>Dryft Privacy Policy</h1>
   <div class="updated">Last updated: December 4, 2026</div>
 
-  <p class="lede">
-    Dryft is a scheduling and dispatch app used by snow removal companies and their crews.
-    This policy explains what information the app collects, why, and who it's shared with.
-    It covers two kinds of people: <strong>account users</strong> (the company's own
-    dispatchers and drivers, who log in to the app) and <strong>end customers</strong>
-    (the people the company plows for, whose information is entered into the app by the
-    company — not collected directly from them by us).
+  <p>
+    Dryft is a scheduling and dispatch app for snow removal companies and their crews.
   </p>
 
-  <h2>Information account users provide</h2>
+  <h2>Information we collect</h2>
   <ul>
-    <li><strong>Account details</strong> — name, phone number, and role (dispatcher or
-      driver), collected when a company sets up your account and when you sign in.</li>
-    <li><strong>Location, while actively on a route</strong> — if you're a driver, your
-      precise location is recorded periodically while you have an active route open, so
-      dispatch can see where trucks are on a live map. This stops as soon as you close the
-      route or the app isn't in use — location is never collected in the background.</li>
-    <li><strong>Arrival and completion locations</strong> — when you mark a stop arrived or
-      complete, your location at that moment is recorded as part of the service record for
-      that stop.</li>
+    <li><strong>Account info</strong> — name, phone number, and role, when a driver or
+      dispatcher's account is set up.</li>
+    <li><strong>Location</strong> — a driver's location is recorded while they have an
+      active route open, so dispatch can see trucks on a live map, and at the moment a
+      stop is marked arrived or complete. Location is never collected in the background.</li>
+    <li><strong>Customer and property info</strong> — dispatchers enter their own
+      customers' name, phone, address, and service details (e.g. gate codes, service type)
+      to schedule and route service.</li>
   </ul>
 
-  <h2>Information entered about end customers</h2>
-  <p>
-    Dispatchers enter the following into the app about the company's own customers, in
-    order to schedule and route service to them:
-  </p>
-  <ul>
-    <li>Name, phone number, and service address</li>
-    <li>Property details relevant to service — notes about the property, gate codes, and
-      service type (e.g. driveway, walkway, commercial lot)</li>
-    <li>Whether the customer has agreed to receive SMS updates about their service</li>
-  </ul>
-  <p>
-    If you're an end customer and have a question about information a company has entered
-    about you in Dryft, please contact that company directly — they control that data, not
-    us.
-  </p>
+  <h2>How it's used</h2>
+  <p>To schedule and dispatch service, show dispatchers where crews are, and verify when
+    and where a stop was completed. We don't use this data for advertising and don't sell
+    it.</p>
 
-  <h2>Address lookup</h2>
-  <p>
-    When a dispatcher types an address into the app, the text they've typed so far is sent
-    to Google's Places API (through our own server, not directly from the app) to return
-    matching address suggestions. No other personal information is included in that
-    request.
-  </p>
+  <h2>Sharing</h2>
+  <p>We use Supabase (database hosting) and Auth0 (sign-in) to run the app, and Google's
+    Places API for address lookup. Each only receives what it needs to do its job.</p>
 
-  <h2>How this information is used</h2>
-  <ul>
-    <li>To schedule, route, and dispatch snow removal service</li>
-    <li>To show dispatchers where their crews currently are</li>
-    <li>To verify and record when and where a stop was actually serviced</li>
-    <li>To look up and confirm service addresses</li>
-  </ul>
-  <p>We do not use this information for advertising, and we do not sell it to anyone.</p>
+  <h2>Retention</h2>
+  <p>Service records are kept as the company's history of work performed. Removing a
+    customer or route hides it from current scheduling but doesn't erase past records. To
+    request deletion, contact us below.</p>
 
-  <h2>Who we share it with</h2>
-  <p>We use a small number of service providers to run the app. Each only receives what it
-    needs to do its job:</p>
-  <ul>
-    <li><strong>Supabase</strong> — hosts our database and backend infrastructure</li>
-    <li><strong>Auth0</strong> — handles account sign-in</li>
-    <li><strong>Google</strong> — provides address lookup (Places API), as described above</li>
-  </ul>
-
-  <h2>On-device storage</h2>
-  <p>
-    If a driver's device loses connectivity while updating a stop's status, that update is
-    held on the device temporarily and sent automatically once connectivity returns. It
-    isn't used for anything else and isn't retained once it's successfully sent.
-  </p>
-
-  <h2>Data retention</h2>
-  <p>
-    Service records (routes run, stops completed, arrival/completion times and locations)
-    are kept as the company's own historical record of service performed. When a
-    dispatcher removes a customer or deletes a route, it's deactivated and hidden from
-    current scheduling — it is not immediately deleted, so that past service history stays
-    intact. To request deletion of specific information, contact the company you receive
-    service from, or reach us directly at the address below.
-  </p>
-
-  <h2>Children's privacy</h2>
-  <p>Dryft is a business tool for snow removal companies and their crews. It is not
-    directed at children, and we do not knowingly collect information from anyone under
-    13.</p>
-
-  <h2>Changes to this policy</h2>
-  <p>If this policy changes, we'll update the date at the top of this page.</p>
+  <h2>Children</h2>
+  <p>Dryft is a business tool and isn't directed at children.</p>
 
   <h2>Contact</h2>
-  <p>
-    Questions about this policy or your information can be sent to
-    <a href="mailto:privacy@dryft.app">privacy@dryft.app</a>.
-  </p>
+  <p><a href="mailto:austin.kirkwood@outlook.com">austin.kirkwood@outlook.com</a></p>
 
   <footer>Dryft — snow removal dispatch &amp; crew scheduling.</footer>
 </main>
